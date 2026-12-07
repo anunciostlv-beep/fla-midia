@@ -1,0 +1,118 @@
+{
+ "data": "2026-12-14",
+ "posts": [
+  {
+   "tipo": "reels",
+   "arquivo": "natal_dividas",
+   "horario": "12:00",
+   "legenda": "O Natal vai movimentar R$ 198 milhões em Campo Grande. Mas boa parte do 13º já tem destino: as dívidas. 🎄💳\n\n📈 A CDL projeta alta real de 2,1% nas vendas de Natal na Capital.\n💳 72% dos consumidores pretendem usar a 1ª parcela do 13º para quitar dívidas.\n🏬 Em todo o MS, a Fecomércio estima R$ 1,6 bilhão movimentados no Natal e Ano Novo.\n\nE o seu 13º, vai para presente ou para pagar conta? Comenta 👇\n\nFontes: CDL Campo Grande e Fecomércio-MS, via Correio do Estado, A Crítica e Midiamax.\n\n#campogrande #ms #natal #economia #13salario",
+   "trocas": [
+    [
+     "cento e noventa e oito milhões de reais",
+     "R$ 198 milhões"
+    ],
+    [
+     "dois vírgula um por cento",
+     "2,1%"
+    ],
+    [
+     "setenta e dois por cento",
+     "72%"
+    ],
+    [
+     "décimo terceiro",
+     "13º"
+    ],
+    [
+     "um vírgula seis bilhão de reais",
+     "R$ 1,6 bilhão"
+    ]
+   ],
+   "ticker": [
+    "Etanol custa 63% do preço da gasolina em CG (ANP)",
+    "Usina de R$ 901,5 mi é autorizada na Capital",
+    "Festas devem movimentar R$ 1,6 bi em MS (Fecomércio)"
+   ],
+   "cenas": [
+    {
+     "fala": "O Natal deve movimentar cento e noventa e oito milhões de reais no comércio de Campo Grande.",
+     "fundo": {
+      "video": "pixabay:video:christmas shopping#0"
+     },
+     "abertura": {
+      "linhas": [
+       "Natal de",
+       "R$ 198 milhões"
+      ],
+      "numero": "mas com dívida no bolso"
+     }
+    },
+    {
+     "fala": "A estimativa é da CDL, a Câmara de Dirigentes Lojistas, e representa alta real de dois vírgula um por cento sobre o ano passado.",
+     "fundo": {
+      "foto": "/home/claude/fotos/avenida.jpg"
+     },
+     "faixa": {
+      "titulo": "Natal deve movimentar R$ 198 mi",
+      "sub": "Campo Grande",
+      "em": 0.2
+     },
+     "card": {
+      "label": "Alta real nas vendas de Natal",
+      "grande": "+2,1%",
+      "fonte": "Fonte: CDL Campo Grande",
+      "em": 2.0
+     }
+    },
+    {
+     "fala": "Só que tem um detalhe: setenta e dois por cento dos consumidores vão usar a primeira parcela do décimo terceiro para pagar dívidas.",
+     "fundo": {
+      "video": "pixabay:video:shopping mall people#0"
+     },
+     "faixa": {
+      "titulo": "13º vai para as dívidas",
+      "sub": "Pesquisa CDL",
+      "em": 0.2
+     },
+     "card": {
+      "label": "Vão usar a 1ª parcela do 13º em dívidas",
+      "grande": "72%",
+      "fonte": "Fonte: CDL Campo Grande",
+      "conta": true,
+      "em": 2.4
+     }
+    },
+    {
+     "fala": "No estado inteiro, a Fecomércio estima que Natal e Ano Novo movimentem um vírgula seis bilhão de reais.",
+     "fundo": {
+      "video": "pixabay:video:christmas street lights#0"
+     },
+     "faixa": {
+      "titulo": "Festas movimentam R$ 1,6 bi",
+      "sub": "Mato Grosso do Sul",
+      "em": 0.2
+     },
+     "card": {
+      "label": "Natal e Ano Novo em MS",
+      "grande": "R$ 1,6 bi",
+      "fonte": "Fonte: Fecomércio-MS",
+      "conta": true,
+      "em": 1.6
+     }
+    },
+    {
+     "fala": "Ou seja: o dinheiro vai circular, mas boa parte do décimo terceiro vai direto para as contas.",
+     "fundo": {
+      "foto": "/home/claude/fotos/catedral.jpg"
+     }
+    },
+    {
+     "fala": "E o seu décimo terceiro, vai para presente ou para pagar conta? Comenta aí.",
+     "fundo": {
+      "foto": "/home/claude/fotos/parque.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

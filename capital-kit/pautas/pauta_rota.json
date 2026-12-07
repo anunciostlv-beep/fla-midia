@@ -1,0 +1,95 @@
+{
+ "data": "2026-12-06",
+ "posts": [
+  {
+   "tipo": "reels",
+   "arquivo": "rota_bioceanica",
+   "horario": "19:00",
+   "legenda": "Uma rota até o Pacífico que pode movimentar US$ 2 bilhões por ano, com Campo Grande no caminho. 🚛🌎\n\n💵 O Itamaraty estima US$ 2 bi/ano em comércio entre o Brasil e os países do corredor.\n🌉 A ponte entre Porto Murtinho e Carmelo Peralta (PY) tem cerca de 1,3 km e está na reta final.\n⚠️ Mas os acessos do lado brasileiro estão atrasados, e a travessia segue de balsa.\n\nVocê acha que a Rota Bioceânica vai mudar Campo Grande? Comenta 👇\n\nFontes: Itamaraty (via Correio do Estado e Campo Grande News), CNN Brasil, NSC Total, Correio do Estado e Gazeta do Povo.\n\n#campogrande #ms #rotabioceanica #economia #logistica",
+   "trocas": [
+    [
+     "dois bilhões de dólares",
+     "US$ 2 bilhões"
+    ],
+    [
+     "um vírgula três quilômetros",
+     "1,3 km"
+    ]
+   ],
+   "ticker": [
+    "Cesta básica chega a R$ 848,51 em CG (Dieese)",
+    "Capital tem 148,5 mil empresas ativas",
+    "Natal deve movimentar R$ 198 mi na Capital"
+   ],
+   "cenas": [
+    {
+     "fala": "Uma rota até o Pacífico pode movimentar dois bilhões de dólares por ano. E Campo Grande está bem no caminho.",
+     "fundo": {
+      "video": "pixabay:video:trucks highway#0"
+     },
+     "abertura": {
+      "linhas": [
+       "Rota de",
+       "US$ 2 bi por ano"
+      ],
+      "numero": "e a Capital no caminho"
+     }
+    },
+    {
+     "fala": "A estimativa é do Itamaraty, para o comércio entre o Brasil e os países do corredor, como Paraguai, Argentina e Chile.",
+     "fundo": {
+      "video": "pixabay:video:container port#0"
+     },
+     "faixa": {
+      "titulo": "Rota Bioceânica",
+      "sub": "Brasil · Paraguai · Argentina · Chile",
+      "em": 0.2
+     },
+     "card": {
+      "label": "Comércio previsto por ano",
+      "grande": "US$ 2 bi",
+      "fonte": "Fontes: Itamaraty, via Correio do Estado e Campo Grande News",
+      "conta": true,
+      "em": 2.2
+     }
+    },
+    {
+     "fala": "A ponte entre Porto Murtinho e Carmelo Peralta, no Paraguai, tem cerca de um vírgula três quilômetros e está na reta final.",
+     "fundo": {
+      "video": "pixabay:video:bridge river aerial#0"
+     },
+     "card": {
+      "label": "Ponte sobre o Rio Paraguai",
+      "grande": "1,3 km",
+      "fonte": "Fontes: CNN Brasil e NSC Total",
+      "conta": true,
+      "em": 1.8
+     }
+    },
+    {
+     "fala": "O problema: os acessos do lado brasileiro estão atrasados. Enquanto isso, a travessia continua sendo feita de balsa.",
+     "fundo": {
+      "video": "pixabay:video:river ferry#0"
+     },
+     "faixa": {
+      "titulo": "Acessos brasileiros atrasados",
+      "sub": "Fontes: Correio do Estado e Gazeta do Povo",
+      "em": 0.3
+     }
+    },
+    {
+     "fala": "Para Campo Grande, a aposta é virar polo logístico, com caminhões, armazéns e empregos no caminho do Pacífico.",
+     "fundo": {
+      "foto": "/home/claude/fotos/avenida.jpg"
+     }
+    },
+    {
+     "fala": "Você acha que a Rota Bioceânica vai mudar Campo Grande? Comenta aí.",
+     "fundo": {
+      "foto": "/home/claude/fotos/parque.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

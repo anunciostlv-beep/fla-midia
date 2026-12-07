@@ -1,0 +1,111 @@
+{
+ "data": "2026-12-06",
+ "posts": [
+  {
+   "tipo": "reels",
+   "arquivo": "usina_tv",
+   "horario": "12:00",
+   "legenda": "Campo Grande pode ganhar uma usina de quase R$ 1 bilhão ⚡\n\nO Ministério de Minas e Energia autorizou a UTE Campogrande, termelétrica movida a gás natural na Capital.\n\n💰 Investimento previsto: R$ 901,5 milhões\n⚙️ 5 unidades de 50 MW, total de 250 MW\n📅 Operação prevista até agosto de 2029\n\nVocê acha que Campo Grande precisa desse tipo de investimento? Comenta 👇\n\nFontes: Ministério de Minas e Energia (Diário Oficial da União) e Correio do Estado.\n\n#campogrande #ms #economia #energia #investimento",
+   "trocas": [
+    [
+     "quase um bilhão de reais",
+     "quase R$ 1 bilhão"
+    ],
+    [
+     "novecentos e um milhões e meio de reais",
+     "R$ 901,5 milhões"
+    ],
+    [
+     "duzentos e cinquenta megawatts",
+     "250 MW"
+    ],
+    [
+     "cinquenta megawatts",
+     "50 MW"
+    ]
+   ],
+   "cenas": [
+    {
+     "fala": "Campo Grande pode ganhar uma usina de quase um bilhão de reais.",
+     "fundo": {
+      "video": "pixabay:video:power plant#0"
+     },
+     "abertura": {
+      "linhas": [
+       "Usina de quase",
+       "R$ 1 bilhão"
+      ],
+      "numero": "na Capital"
+     }
+    },
+    {
+     "fala": "O governo federal autorizou a UTE Campogrande, uma termelétrica movida a gás natural, aqui na Capital.",
+     "fundo": {
+      "video": "pixabay:video:electricity substation#0"
+     },
+     "faixa": {
+      "titulo": "Usina a gás autorizada",
+      "sub": "Ministério de Minas e Energia",
+      "em": 0.3
+     }
+    },
+    {
+     "fala": "O investimento previsto é de novecentos e um milhões e meio de reais.",
+     "fundo": {
+      "video": "pixabay:video:power lines#0"
+     },
+     "card": {
+      "label": "Investimento previsto",
+      "grande": "R$ 901,5 mi",
+      "fonte": "Fontes: MME (DOU) e Correio do Estado",
+      "conta": true,
+      "em": 0.4
+     }
+    },
+    {
+     "fala": "Serão cinco unidades de cinquenta megawatts cada, somando duzentos e cinquenta megawatts.",
+     "fundo": {
+      "video": "pixabay:video:power plant#0",
+      "inicio": 6
+     },
+     "card": {
+      "label": "Capacidade total",
+      "grande": "250 MW",
+      "fonte": "Fontes: MME (DOU) e Correio do Estado",
+      "conta": true,
+      "em": 1.6
+     }
+    },
+    {
+     "fala": "A previsão é que todas estejam funcionando até agosto de 2029.",
+     "fundo": {
+      "foto": "/home/claude/fotos/avenida.jpg"
+     },
+     "card": {
+      "label": "Operação prevista",
+      "grande": "Ago/2029",
+      "fonte": "Fontes: MME (DOU) e Correio do Estado",
+      "em": 0.5
+     }
+    },
+    {
+     "fala": "Termelétrica a gás funciona como reserva do sistema: entra em ação quando as outras fontes não dão conta.",
+     "fundo": {
+      "video": "pixabay:video:power lines#1"
+     }
+    },
+    {
+     "fala": "E você, acha que Campo Grande precisa desse tipo de investimento? Comenta aí.",
+     "fundo": {
+      "foto": "/home/claude/fotos/parque.jpg"
+     }
+    }
+   ],
+   "ticker": [
+    "Cesta básica chega a R$ 848,51 em CG (Dieese)",
+    "Capital tem 148,5 mil empresas ativas",
+    "Natal deve movimentar R$ 198 mi na Capital"
+   ]
+  }
+ ]
+}
